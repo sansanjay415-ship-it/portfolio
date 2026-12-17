@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { Award, Edit3, ExternalLink, Plus, RotateCcw, X } from "lucide-react";
-import { CertificateItem, INITIAL_CERTIFICATES } from "../data/portfolio";
+import { CertificateItem, INITIAL_CERTIFICATES } from "./portfolio";
 
 const STORAGE_KEY = "sanjay_certificates_v1";
 

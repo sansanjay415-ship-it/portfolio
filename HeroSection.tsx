@@ -1,6 +1,6 @@
 import React from "react";
 import { ArrowDownRight, Download, Github, Linkedin } from "lucide-react";
-import { PERSONAL_INFO } from "../data/portfolio";
+import { PERSONAL_INFO } from "./portfolio";
 import { ProfileFrame } from "./ProfileFrame";
 
 interface HeroSectionProps {

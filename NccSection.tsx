@@ -1,6 +1,6 @@
 import React from "react";
 import { Anchor, Compass } from "lucide-react";
-import { NCC_VALUES } from "../data/portfolio";
+import { NCC_VALUES } from "./portfolio";
 
 export const NccSection: React.FC = () => {
   return (

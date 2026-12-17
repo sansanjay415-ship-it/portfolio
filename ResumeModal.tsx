@@ -5,7 +5,7 @@ import {
   PERSONAL_INFO,
   PROJECTS,
   SKILL_CATEGORIES,
-} from "../data/portfolio";
+} from "./portfolio";
 
 interface ResumeModalProps {
   isOpen: boolean;

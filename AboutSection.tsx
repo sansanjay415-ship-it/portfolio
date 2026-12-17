@@ -1,5 +1,5 @@
 import React from "react";
-import { PERSONAL_INFO } from "../data/portfolio";
+import { PERSONAL_INFO } from "./portfolio";
 import { ProfileFrame } from "./ProfileFrame";
 
 export const AboutSection: React.FC = () => {
