@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { Menu, X, FileText } from "lucide-react";
-import { NAV_ITEMS, PERSONAL_INFO } from "../data/portfolio";
+import { NAV_ITEMS, PERSONAL_INFO } from "./portfolio";
 
 interface NavbarProps {
   onOpenResume: () => void;

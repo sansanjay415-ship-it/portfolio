@@ -11,7 +11,7 @@ import {
   Phone,
   Send,
 } from "lucide-react";
-import { PERSONAL_INFO, PORTFOLIO_CONFIG } from "../data/portfolio";
+import { PERSONAL_INFO, PORTFOLIO_CONFIG } from "./portfolio";
 
 interface FormErrors {
   name?: string;

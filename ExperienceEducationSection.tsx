@@ -1,6 +1,6 @@
 import React from "react";
 import { Briefcase, GraduationCap } from "lucide-react";
-import { INTERNSHIPS, PERSONAL_INFO } from "../data/portfolio";
+import { INTERNSHIPS, PERSONAL_INFO } from "./portfolio";
 
 export const ExperienceEducationSection: React.FC = () => {
   return (

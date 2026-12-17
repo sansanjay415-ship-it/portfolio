@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { User } from "lucide-react";
-import { PERSONAL_INFO } from "../data/portfolio";
+import { PERSONAL_INFO } from "./portfolio";
 
 interface ProfileFrameProps {
   sizeClass?: string;

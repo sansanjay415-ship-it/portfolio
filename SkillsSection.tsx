@@ -6,7 +6,7 @@ import {
   BarChart3,
   ShieldCheck,
 } from "lucide-react";
-import { SKILL_CATEGORIES } from "../data/portfolio";
+import { SKILL_CATEGORIES } from "./portfolio";
 
 const CATEGORY_ICONS: Record<string, React.ReactNode> = {
   programming: <Code2 className="h-5 w-5 text-emerald-400" aria-hidden="true" />,

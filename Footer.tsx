@@ -1,6 +1,6 @@
 import React from "react";
 import { ArrowUp, Github, Linkedin, Mail } from "lucide-react";
-import { NAV_ITEMS, PERSONAL_INFO } from "../data/portfolio";
+import { NAV_ITEMS, PERSONAL_INFO } from "./portfolio";
 
 export const Footer: React.FC = () => {
   const scrollToTop = () => {
