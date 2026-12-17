@@ -1,3 +1,4 @@
+
 import React, { useEffect, useState } from "react";
 import {
   ArrowUpRight,
@@ -7,7 +8,7 @@ import {
   Github,
   X,
 } from "lucide-react";
-import { PERSONAL_INFO, PROJECTS, ProjectItem } from "../data/portfolio";
+import { PERSONAL_INFO, PROJECTS, ProjectItem } from "./portfolio";
 
 const STORAGE_KEY = "sanjay_project_repos_v1";
 
@@ -143,7 +144,7 @@ export const ProjectsSection: React.FC = () => {
                   </div>
 
                   <div className="mt-6 space-y-5 border-t border-zinc-800/80 pt-5">
-                    {/* Clean unboxed technology list */}
+                    {/* Technology List */}
                     <p className="font-mono text-xs text-zinc-300">
                       {project.technologies.join(" · ")}
                     </p>
@@ -248,7 +249,7 @@ export const ProjectsSection: React.FC = () => {
                   devices, update{" "}
                   <span className="font-mono text-zinc-300">repoUrl</span> in{" "}
                   <span className="font-mono text-zinc-300">
-                    src/data/portfolio.ts
+                    portfolio.ts
                   </span>
                   .
                 </p>
