@@ -1,3 +1,4 @@
+
 /**
  * @license
  * SPDX-License-Identifier: Apache-2.0
@@ -6,17 +7,18 @@
 import React, { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { Navbar } from "./components/Navbar";
-import { HeroSection } from "./components/HeroSection";
-import { AboutSection } from "./components/AboutSection";
-import { SkillsSection } from "./components/SkillsSection";
-import { ProjectsSection } from "./components/ProjectsSection";
-import { ExperienceEducationSection } from "./components/ExperienceEducationSection";
-import { CertificationsSection } from "./components/CertificationsSection";
-import { NccSection } from "./components/NccSection";
-import { ContactSection } from "./components/ContactSection";
-import { Footer } from "./components/Footer";
-import { ResumeModal } from "./components/ResumeModal";
+
+import { Navbar } from "./Navbar";
+import { HeroSection } from "./HeroSection";
+import { AboutSection } from "./AboutSection";
+import { SkillsSection } from "./SkillsSection";
+import { ProjectsSection } from "./ProjectsSection";
+import { ExperienceEducationSection } from "./ExperienceEducationSection";
+import { CertificationsSection } from "./CertificationsSection";
+import { NccSection } from "./NccSection";
+import { ContactSection } from "./ContactSection";
+import { Footer } from "./Footer";
+import { ResumeModal } from "./ResumeModal";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -28,10 +30,10 @@ export default function App() {
     const prefersReducedMotion = window.matchMedia(
       "(prefers-reduced-motion: reduce)"
     ).matches;
+
     if (prefersReducedMotion || !rootRef.current) return;
 
     const ctx = gsap.context(() => {
-      // Smooth staggered entrance for above-the-fold hero elements
       gsap.from(".hero-animate", {
         y: 22,
         opacity: 0,
@@ -41,7 +43,6 @@ export default function App() {
         clearProps: "transform,opacity",
       });
 
-      // ScrollTrigger section reveals
       gsap.utils.toArray<HTMLElement>(".reveal-section").forEach((section) => {
         gsap.from(section, {
           y: 28,
@@ -57,7 +58,6 @@ export default function App() {
         });
       });
 
-      // Skill progress indicator bars reveal on scroll
       gsap.utils.toArray<HTMLElement>(".skill-bar-fill").forEach((bar) => {
         gsap.from(bar, {
           scaleX: 0,
@@ -96,7 +96,10 @@ export default function App() {
 
       <Footer />
 
-      <ResumeModal isOpen={resumeOpen} onClose={() => setResumeOpen(false)} />
+      <ResumeModal
+        isOpen={resumeOpen}
+        onClose={() => setResumeOpen(false)}
+      />
     </div>
   );
 }
